@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; font-src 'self'; connect-src 'none'; base-uri 'none'; form-action 'none'; object-src 'none'">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#171717">
+  <meta name="description" content="Conheça a Orvéli. Camisetas, alfaiataria leve e acessórios em tons naturais, com preços acessíveis em reais.">
+  <title>Orvéli — Essenciais de moda</title>
+  <link rel="icon" href="./assets/mark.svg" type="image/svg+xml">
+  <link rel="preload" as="font" href="./assets/cormorant.woff2" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="./style.css">
+  <script src="./catalog.js" defer></script>
+  <link rel="stylesheet" href="./premium.css">
+  <script src="./collection.js" defer></script>
+  <script src="./shop.js" defer></script>
+  <script src="./storefront.js" defer></script>
+  <script src="./purchase.js" defer></script>
+  <link rel="stylesheet" href="./demo.css">
+  <script src="./demo.js" defer></script>
+  <script src="./navigation.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">Pular para o conteúdo</a>
+  <header id="masthead">
+    <div class="mast-inner">
+      <nav aria-label="Menu principal" class="desktop-nav">
+        <button class="open-nav" data-act="mega" aria-expanded="false" aria-controls="expanded">Coleção <i data-i="down"></i></button>
+        <a href="#colecao/feminino">Feminino</a><a href="#colecao/masculino">Masculino</a><a href="#colecao/novidades">Novidades</a>
+      </nav>
+      <div class="mobile-tools"><button class="icon-btn" data-act="menu" aria-label="Menu"><i data-i="menu"></i></button><button class="icon-btn" data-act="search" aria-label="Buscar peças"><i data-i="search"></i></button></div>
+      <a class="wordmark" href="#inicio" aria-label="Orvéli, início">ORVÉLI</a>
+      <div class="tools">
+        <button class="icon-btn desktop" data-act="search" aria-label="Buscar peças"><i data-i="search"></i></button>
+        <a class="icon-btn" href="#favoritos" aria-label="Favoritos"><i data-i="heart"></i></a>
+        <button class="icon-btn desktop" data-act="profile" aria-label="Meu perfil"><i data-i="user"></i></button>
+        <button class="icon-btn bag-control" data-act="bag" aria-label="Abrir sacola"><i data-i="bag"></i><span id="bag-count">0</span></button>
+      </div>
+    </div>
+    <div id="expanded" hidden></div>
+  </header>
+  <main id="main" tabindex="-1"><div class="loading" role="status">Carregando a coleção…</div></main>
+  <footer id="footer"></footer>
+  <dialog id="panel" aria-labelledby="panel-title"><div id="panel-body"></div></dialog>
+  <div id="toast" role="status" aria-live="polite" aria-atomic="true"></div>
+  <noscript>Ative o JavaScript para navegar pela coleção e usar a sacola.</noscript>
+</body>
+</html>
